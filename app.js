@@ -80,7 +80,6 @@ const MASTER_TEACHERS = [
   { nama: "Dimas Dwi Goestoro", email: "dimasdwigoestoro@gmail.com", noWa: "6281367588176" },
   { nama: "Elia Santo Ekawalta Perangin Angin", email: "eliaperanginangin21@guru.sma.belajar.id", noWa: "6281367230157" },
   { nama: "Erieka Rahmah", email: "eriekarahm23@gmail.com", noWa: "6285172392302" },
-  { nama: "Erieka Rahmah", email: "eriekarahm23@gmail.com", noWa: "6285172392302" },
   { nama: "Elisabet Bunganlela Sabono", email: "elisabetsabono2@gmail.com", noWa: "628381245975" },
   { nama: "Ferdiyanto", email: "ferdiyanto6q@gmail.com", noWa: "6287713426806" },
   { nama: "Ghea Aprilia", email: "gheaaprilia@gmail.com", noWa: "62859109910306" },
@@ -1000,7 +999,7 @@ function renderHistoriTable() {
     
     // HANYA JIMMY
       html += '<button type="button" class="btn-icon btn-edit" data-action="edit" data-id="' + r.id + '">Edit</button>';
-      html += '<button type="button" class="btn-icon btn-delete" data-action="delete" data-id="' + r.id + '">Hapus</button>'; 
+      // html += '<button type="button" class="btn-icon btn-delete" data-action="delete" data-id="' + r.id + '">Hapus</button>'; 
     // JIMMY GANTENG 
 
     html += "</td>";
@@ -1430,7 +1429,7 @@ function getTodayDateString() {
 // Periode kuota TIDAK dimulai tanggal 1. Periode dimulai setiap tanggal 15
 // dan berakhir tanggal 14 bulan berikutnya (contoh: 15 Agustus - 14 September).
 
-const QUOTA_LIMIT = 150;
+const QUOTA_LIMIT = 200;
 
 const MONTH_NAMES_TITLE_CASE = [
   "Januari", "Februari", "Maret", "April", "Mei", "Juni",
